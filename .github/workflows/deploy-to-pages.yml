@@ -18,6 +18,15 @@ jobs:
     name: Enviar index.html para jukaze/jukaze.github.io
     runs-on: ubuntu-latest
     steps:
+      - name: Verificar secret PAGES_REPO_TOKEN
+        env:
+          PAGES_REPO_TOKEN: ${{ secrets.PAGES_REPO_TOKEN }}
+        run: |
+          if [ -z "$PAGES_REPO_TOKEN" ]; then
+            echo "::error::Secret PAGES_REPO_TOKEN não encontrado. Crie um Personal Access Token com permissão 'Contents: Read and write' em jukaze/jukaze.github.io e adicione em Settings > Secrets and variables > Actions deste repositório com o nome PAGES_REPO_TOKEN."
+            exit 1
+          fi
+
       - name: Checkout deste repositório
         uses: actions/checkout@v4
         with:
