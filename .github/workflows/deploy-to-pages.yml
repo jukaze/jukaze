@@ -32,28 +32,50 @@ jobs:
         with:
           path: source
 
-      - name: Checkout de jukaze/jukaze.github.io
-        uses: actions/checkout@v4
-        with:
-          repository: jukaze/jukaze.github.io
-          ref: main
-          token: ${{ secrets.PAGES_REPO_TOKEN }}
-          path: target-pages
-
-      - name: Copiar index.html
+      - name: Publicar index.html em jukaze/jukaze.github.io
+        env:
+          PAGES_REPO_TOKEN: ${{ secrets.PAGES_REPO_TOKEN }}
         run: |
+          set -euo pipefail
+
+          # Autenticação temporária via GIT_ASKPASS (sem expor o token na URL ou nos logs)
+          ASKPASS="$(mktemp)"
+          trap 'rm -f "$ASKPASS"' EXIT
+          cat > "$ASKPASS" <<'EOF'
+          #!/bin/sh
+          case "$1" in
+            *Username*) echo "x-access-token" ;;
+            *Password*) echo "$PAGES_REPO_TOKEN" ;;
+          esac
+          EOF
+          chmod 700 "$ASKPASS"
+
+          export GIT_ASKPASS="$ASKPASS"
+          export GIT_TERMINAL_PROMPT=0
+
+          REPO_URL="https://github.com/jukaze/jukaze.github.io.git"
+
+          # Funciona tanto se o repositório estiver vazio quanto se já tiver commits
+          if git ls-remote --heads "$REPO_URL" main | grep -q "refs/heads/main"; then
+            git clone --branch main --depth=1 "$REPO_URL" target-pages
+          else
+            mkdir -p target-pages
+            git -C target-pages init -b main
+            git -C target-pages remote add origin "$REPO_URL"
+          fi
+
           cp source/index.html target-pages/index.html
           touch target-pages/.nojekyll
 
-      - name: Commit e push se houver alterações
-        working-directory: target-pages
-        run: |
+          cd target-pages
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add index.html .nojekyll
+
           if git diff --cached --quiet; then
             echo "Nenhuma alteração para publicar."
             exit 0
           fi
+
           git commit -m "Atualiza index.html a partir de jukaze/jukaze"
-          git push origin main
+          git push -u origin main
