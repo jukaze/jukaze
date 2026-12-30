@@ -13,6 +13,7 @@ Este é um perfil que criei para armazenar os Apps que crio com o Google AI Stud
 | <img src="./assets/tasks.svg" width="36" height="36" alt="tasks" /> | **[tasks](https://github.com/jukaze/tasks)** · [Abrir app](https://jukaze.github.io/tasks/) | App de tarefas com linguagem natural |
 | <img src="./assets/notes.svg" width="36" height="36" alt="notes" /> | **[notes](https://github.com/jukaze/notes)** · [Abrir app](https://jukaze.github.io/notes/) | App de anotações simples |
 | <img src="./assets/finance.svg" width="36" height="36" alt="finance" /> | **[finance](https://github.com/jukaze/finance)** · [Abrir app](https://jukaze.github.io/finance/) | App de finanças e acompanhamento de mensalidades |
+| <img src="./assets/ciclo21.svg" width="36" height="36" alt="ciclo21" /> | **[ciclo21](https://github.com/jukaze/ciclo21)** · [Abrir app](https://jukaze.github.io/ciclo21/) | App para acompanhamento de uso do Ciclo21 |
 
 ---
 
@@ -32,5 +33,5 @@ Este é um perfil que criei para armazenar os Apps que crio com o Google AI Stud
 ## Linguagens
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=java,html,css,js&theme=dark" alt="Linguagens de programação: Java, HTML, CSS e JavaScript" />
+  <img src="https://skillicons.dev/icons?i=java,html,css,js,ts&theme=dark" alt="Linguagens de programação: Java, HTML, CSS, JavaScript e TypeScript" />
 </p>
