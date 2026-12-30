@@ -1,0 +1,6 @@
+{
+  "name": "README de Perfil — jukaze",
+  "description": "Gerador e visualizador do README.md de perfil do GitHub de jukaze, com ícones SVG extraídos dos projetos, GitHub Stats e skillicons.dev.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

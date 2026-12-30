@@ -1,11 +1,36 @@
-<div align="center">
+# Olá, me chamo Tukain
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+Este é um perfil que criei para armazenar os Apps que crio com o Google AI Studio
 
-  <h1>Built with AI Studio</h2>
+[Site pessoal](https://tukain.win) · [GitHub](https://github.com/jukaze)
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+---
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+## Projetos
 
-</div>
+| Ícone | Projeto | Descrição |
+| :---: | :--- | :--- |
+| <img src="./assets/tasks.svg" width="36" height="36" alt="tasks" /> | **[tasks](https://github.com/jukaze/tasks)** · [Abrir app](https://jukaze.github.io/tasks/) | App de tarefas com linguagem natural |
+| <img src="./assets/notes.svg" width="36" height="36" alt="notes" /> | **[notes](https://github.com/jukaze/notes)** · [Abrir app](https://jukaze.github.io/notes/) | App de anotações simples |
+| <img src="./assets/finance.svg" width="36" height="36" alt="finance" /> | **[finance](https://github.com/jukaze/finance)** · [Abrir app](https://jukaze.github.io/finance/) | App de finanças e acompanhamento de mensalidades |
+
+---
+
+## GitHub Stats
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=jukaze&show_icons=true&hide_border=true&theme=monokai&locale=pt-br" alt="GitHub Stats de jukaze" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jukaze&layout=compact&hide_border=true&theme=monokai&locale=pt-br" alt="Linguagens mais usadas por jukaze" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=jukaze&hide_border=true&theme=monokai&locale=pt_BR" alt="GitHub Streak de jukaze" />
+</p>
+
+---
+
+## Linguagens
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,html,css,js&theme=dark" alt="Linguagens de programação: Java, HTML, CSS e JavaScript" />
+</p>
