@@ -1,0 +1,50 @@
+name: Publicar index.html em jukaze.github.io
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - "index.html"
+      - ".github/workflows/deploy-to-pages.yml"
+  workflow_dispatch:
+
+concurrency:
+  group: "deploy-jukaze-pages"
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    name: Enviar index.html para jukaze/jukaze.github.io
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout deste repositório
+        uses: actions/checkout@v4
+        with:
+          path: source
+
+      - name: Checkout de jukaze/jukaze.github.io
+        uses: actions/checkout@v4
+        with:
+          repository: jukaze/jukaze.github.io
+          ref: main
+          token: ${{ secrets.PAGES_REPO_TOKEN }}
+          path: target-pages
+
+      - name: Copiar index.html
+        run: |
+          cp source/index.html target-pages/index.html
+          touch target-pages/.nojekyll
+
+      - name: Commit e push se houver alterações
+        working-directory: target-pages
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add index.html .nojekyll
+          if git diff --cached --quiet; then
+            echo "Nenhuma alteração para publicar."
+            exit 0
+          fi
+          git commit -m "Atualiza index.html a partir de jukaze/jukaze"
+          git push origin main
