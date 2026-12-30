@@ -19,12 +19,12 @@ Este é um perfil que criei para armazenar os Apps que crio com o Google AI Stud
 ## GitHub Stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=jukaze&show_icons=true&hide_border=true&theme=monokai&locale=pt-br" alt="GitHub Stats de jukaze" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jukaze&layout=compact&hide_border=true&theme=monokai&locale=pt-br" alt="Linguagens mais usadas por jukaze" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=jukaze&show_icons=true&hide_border=true&theme=transparent&locale=pt-br" alt="GitHub Stats de jukaze" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jukaze&layout=compact&hide_border=true&theme=transparent&locale=pt-br" alt="Linguagens mais usadas por jukaze" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=jukaze&hide_border=true&theme=monokai&locale=pt_BR" alt="GitHub Streak de jukaze" />
+  <img src="https://streak-stats.demolab.com?user=jukaze&hide_border=true&theme=transparent&locale=pt_BR" alt="GitHub Streak de jukaze" />
 </p>
 
 ---
