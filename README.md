@@ -15,6 +15,7 @@ Este é um perfil que criei para armazenar os Apps que crio com o Google AI Stud
 | <img src="./assets/finance.svg" width="36" height="36" alt="finance" /> | **[finance](https://github.com/jukaze/finance)** · [Abrir app](https://jukaze.github.io/finance/) | App de finanças e acompanhamento de mensalidades |
 | <img src="./assets/ciclo21.svg" width="36" height="36" alt="ciclo21" /> | **[ciclo21](https://github.com/jukaze/ciclo21)** · [Abrir app](https://jukaze.github.io/ciclo21/) | App para acompanhamento de uso do Ciclo21 |
 | <img src="./assets/site.svg" width="36" height="36" alt="site" /> | **[site](https://github.com/jukaze/site)** · [Visitar site](https://tukain.win) | Meu site |
+| <img src="./assets/music.svg" width="36" height="36" alt="music" /> | **[music](https://github.com/jukaze/music)** · [Abrir app](https://jukaze.github.io/music/) | Player de música simples |
 
 ---
 
